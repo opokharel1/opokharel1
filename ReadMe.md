@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Currently working on web development projects<br>🤝 Looking to collaborate on open-source and AI projects<br>🌱 Currently learning Python, AI/ML, and data analysis<br>💬 Ask me about backend development, APIs, and embedded systems<br>⚡ Fun fact: I chose technology after starting out in biology.
+🔭 Currently working on web development projects<br>🤝 Looking to collaborate on open-source and AI projects<br>🌱 Exploring Python, AI/ML, and data analysis<br>💬 Ask me about backend development, APIs, and embedded systems<br>⚡ Fun fact: I chose technology after starting out in biology.
 
 
 ## 🌐 Socials:
