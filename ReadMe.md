@@ -1,10 +1,6 @@
 # 💫 About Me:
 🔭 Currently working on web development projects<br>🤝 Looking to collaborate on open-source and AI projects<br>🌱 Exploring Python, AI/ML, and data analysis<br>💬 Ask me about backend development, APIs, and embedded systems<br>
 
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/option_pokharel/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/optionpokharel) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:opokharel003@gmail.com) 
-
 # 💻 Tech Stack:
 ### Languages & Markup
 <!-- ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) -->
@@ -44,6 +40,8 @@
 ![](https://streak-stats.demolab.com/?user=opokharel1&theme=date_night&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=opokharel1&theme=date_night&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/option_pokharel/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/optionpokharel) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:opokharel003@gmail.com) 
 <!-- 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=opokharel1&theme=shades-of-purple&no-frame=false&no-bg=false&margin-w=4) 
